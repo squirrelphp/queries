@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.5.1@3f17a6b24a2dbe543e21408c2b19108cf6a355ef">
+<files psalm-version="7.28.0@05dedb9718df8f48111ebe7b53d69451b3bb63b7">
   <file src="src/Builder/FlattenedFieldsWithTypeTrait.php">
     <InvalidReturnType>
       <code><![CDATA[bool[]]]></code>
@@ -8,18 +8,31 @@
       <code><![CDATA[string[]]]></code>
     </InvalidReturnType>
   </file>
+  <file src="src/DB/ConvertStructuredQueryToSQL.php">
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$sanitizedOptions['tables']]]></code>
+    </PossiblyInvalidArgument>
+  </file>
   <file src="src/DBPassToLowerLayerTrait.php">
-    <LessSpecificImplementedReturnType>
-      <code><![CDATA[?array]]></code>
-      <code><![CDATA[?array]]></code>
-      <code><![CDATA[array]]></code>
-      <code><![CDATA[array]]></code>
-    </LessSpecificImplementedReturnType>
     <MissingConstructor>
       <code><![CDATA[$lowerLayer]]></code>
     </MissingConstructor>
   </file>
   <file src="tests/ConnectionErrorHandlerTest.php">
+    <MissingExtensionRequirement>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+      <code><![CDATA[\PDOException]]></code>
+    </MissingExtensionRequirement>
     <TypeDoesNotContainType>
       <code><![CDATA[assertSame]]></code>
     </TypeDoesNotContainType>
@@ -28,5 +41,34 @@
     <TypeDoesNotContainType>
       <code><![CDATA[assertSame]]></code>
     </TypeDoesNotContainType>
+  </file>
+  <file src="tests/Integration/AbstractCommonTests.php">
+    <WeakHash>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+    </WeakHash>
+  </file>
+  <file src="tests/Integration/MySQLIntegrationTest.php">
+    <WeakHash>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+    </WeakHash>
+  </file>
+  <file src="tests/Integration/SQLiteIntegrationTest.php">
+    <WeakHash>
+      <code><![CDATA[\md5('dadaism')]]></code>
+      <code><![CDATA[\md5('dadaism')]]></code>
+    </WeakHash>
   </file>
 </files>

@@ -15,7 +15,7 @@ trait FlattenedFieldsWithTypeTrait
         $values = $this->getFlattenedFields();
 
         foreach ($values as $key => $value) {
-            if (!\is_integer($value) && !\is_string($value)) {
+            if (!\is_int($value) && !\is_string($value)) {
                 throw Debug::createException(
                     DBInvalidOptionException::class,
                     'Flattened integers requested, but not all values were int or string',
@@ -25,7 +25,7 @@ trait FlattenedFieldsWithTypeTrait
 
             // Convert non-int values which do not change when type casted
             if (
-                !\is_integer($value)
+                !\is_int($value)
                 && \strval(\intval($value)) === \strval($value)
             ) {
                 $values[$key] = \intval($value);

@@ -2,30 +2,6 @@
 
 $ignoreErrors = [];
 $ignoreErrors[] = [
-	'message' => '#^Method Squirrel\\\\Queries\\\\Builder\\\\SelectEntries\\:\\:getFlattenedBooleanFields\\(\\) should return array\\<bool\\> but returns array\\<bool\\|float\\|int\\|string\\|null\\>\\.$#',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/../src/Builder/SelectEntries.php',
-];
-$ignoreErrors[] = [
-	'message' => '#^Method Squirrel\\\\Queries\\\\Builder\\\\SelectEntries\\:\\:getFlattenedFloatFields\\(\\) should return array\\<float\\> but returns array\\<bool\\|float\\|int\\|string\\|null\\>\\.$#',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/../src/Builder/SelectEntries.php',
-];
-$ignoreErrors[] = [
-	'message' => '#^Method Squirrel\\\\Queries\\\\Builder\\\\SelectEntries\\:\\:getFlattenedIntegerFields\\(\\) should return array\\<int\\> but returns array\\<bool\\|float\\|int\\|string\\|null\\>\\.$#',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/../src/Builder/SelectEntries.php',
-];
-$ignoreErrors[] = [
-	'message' => '#^Method Squirrel\\\\Queries\\\\Builder\\\\SelectEntries\\:\\:getFlattenedStringFields\\(\\) should return array\\<string\\> but returns array\\<bool\\|float\\|int\\|string\\|null\\>\\.$#',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/../src/Builder/SelectEntries.php',
-];
-$ignoreErrors[] = [
 	'message' => '#^Parameter \\#1 \\$query of method Squirrel\\\\Queries\\\\DBInterface\\:\\:select\\(\\) expects array\\{fields\\?\\: array\\<int\\|string, string\\>, field\\?\\: string, tables\\?\\: array\\<int\\|string, mixed\\>, table\\?\\: string, where\\?\\: array\\<int\\|string, mixed\\>, group\\?\\: array\\<int\\|string, string\\>, order\\?\\: array\\<int\\|string, string\\>, limit\\?\\: int, \\.\\.\\.\\}\\|string, array given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -110,19 +86,19 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/../src/DB/AbstractImplementation.php',
 ];
 $ignoreErrors[] = [
-	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\>, array\\<int, mixed\\> given\\.$#',
+	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\|null\\>, array\\<int, mixed\\> given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/../src/DB/AbstractImplementation.php',
 ];
 $ignoreErrors[] = [
-	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\>, list\\<mixed\\> given\\.$#',
+	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\|null\\>, list\\<mixed\\> given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/../src/DB/AbstractImplementation.php',
 ];
 $ignoreErrors[] = [
-	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\>, mixed given\\.$#',
+	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\|null\\>, mixed given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 2,
 	'path' => __DIR__ . '/../src/DB/AbstractImplementation.php',
@@ -143,6 +119,12 @@ $ignoreErrors[] = [
 	'message' => '#^Parameter \\$offset of method Squirrel\\\\Queries\\\\DB\\\\AbstractImplementation\\:\\:addLimitOffsetToQuery\\(\\) expects int\\|null, mixed given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 1,
+	'path' => __DIR__ . '/../src/DB/AbstractImplementation.php',
+];
+$ignoreErrors[] = [
+	'message' => '#^Possibly invalid array key type mixed\\.$#',
+	'identifier' => 'offsetAccess.invalidOffset',
+	'count' => 2,
 	'path' => __DIR__ . '/../src/DB/AbstractImplementation.php',
 ];
 $ignoreErrors[] = [
@@ -188,15 +170,21 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/../src/DB/ConvertStructuredQueryToSQL.php',
 ];
 $ignoreErrors[] = [
-	'message' => '#^Parameter \\#1 \\$value of function intval expects array\\|bool\\|float\\|int\\|resource\\|string\\|null, mixed given\\.$#',
+	'message' => '#^Parameter \\#1 \\$value of function intval expects array\\|bool\\|float\\|GMP\\|int\\|resource\\|SimpleXMLElement\\|string\\|null, mixed given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 2,
 	'path' => __DIR__ . '/../src/DB/ConvertStructuredQueryToSQL.php',
 ];
 $ignoreErrors[] = [
-	'message' => '#^Parameter \\#1 \\$value of function strval expects bool\\|float\\|int\\|resource\\|string\\|null, mixed given\\.$#',
+	'message' => '#^Parameter \\#1 \\$value of function strval expects bool\\|float\\|GMP\\|int\\|resource\\|string\\|null, mixed given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 1,
+	'path' => __DIR__ . '/../src/DB/ConvertStructuredQueryToSQL.php',
+];
+$ignoreErrors[] = [
+	'message' => '#^Parameter \\#2 \\$array of function implode expects array\\<string\\>, list given\\.$#',
+	'identifier' => 'argument.type',
+	'count' => 5,
 	'path' => __DIR__ . '/../src/DB/ConvertStructuredQueryToSQL.php',
 ];
 $ignoreErrors[] = [
@@ -290,7 +278,7 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/../src/DB/MySQLImplementation.php',
 ];
 $ignoreErrors[] = [
-	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\>, mixed given\\.$#',
+	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\|null\\>, mixed given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/../src/DB/MySQLImplementation.php',
@@ -314,7 +302,7 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/../src/DB/PostgreSQLImplementation.php',
 ];
 $ignoreErrors[] = [
-	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\>, mixed given\\.$#',
+	'message' => '#^Parameter \\#2 \\$values of method Squirrel\\\\Connection\\\\ConnectionInterface\\:\\:executeQuery\\(\\) expects array\\<bool\\|float\\|int\\|Squirrel\\\\Connection\\\\LargeObject\\|string\\|null\\>, mixed given\\.$#',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/../src/DB/PostgreSQLImplementation.php',

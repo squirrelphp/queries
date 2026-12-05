@@ -1,6 +1,6 @@
 {
     "require": {
-        "vimeo/psalm": "^6.0",
+        "vimeo/psalm": "^7.0",
         "psalm/plugin-phpunit": "*",
         "psalm/plugin-mockery": "*"
     }

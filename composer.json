@@ -29,8 +29,8 @@
         "phpunit/phpunit": "^11.2",
         "mockery/mockery": "^1.0",
         "squirrelphp/types": "^1.0",
-        "symfony/finder": "^7.0",
-        "symfony/process": "^7.0"
+        "symfony/finder": "^7.0|^8.0",
+        "symfony/process": "^7.0|^8.0"
     },
     "suggest": {
         "squirrelphp/queries-bundle": "Symfony integration of squirrelphp/queries - automatic assembling of decorated connections",

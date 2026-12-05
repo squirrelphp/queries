@@ -3,10 +3,10 @@
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
 
 # Remove all running docker containers
-docker-compose -f "$DIR/compose/test.yml" --project-directory "$DIR/.." down --volumes --remove-orphans
+docker compose --progress quiet -f "$DIR/compose/test.yml" --project-directory "$DIR/.." down --volumes --remove-orphans
 
 # Test SQLite and real live tests with PostgreSQL and MySQL
-docker-compose -f "$DIR/compose/test.yml" --project-directory "$DIR/.." up --build --force-recreate --renew-anon-volumes --remove-orphans --always-recreate-deps --abort-on-container-exit --exit-code-from=test test
+docker compose --progress quiet -f "$DIR/compose/test.yml" --project-directory "$DIR/.." run --rm test 2>&1
 
 # Remove all running docker containers
-docker-compose -f "$DIR/compose/test.yml" --project-directory "$DIR/.." down --volumes --remove-orphans
+docker compose --progress quiet -f "$DIR/compose/test.yml" --project-directory "$DIR/.." down --volumes --remove-orphans

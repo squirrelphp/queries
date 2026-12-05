@@ -2,4 +2,4 @@
 # Get directory of this script
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
 
-COMPOSER_COMMAND="$@" docker compose -f "$DIR/compose/composer.yml" --project-directory "$DIR/.." --project-name=squirrel_queries_composer up --abort-on-container-exit --exit-code-from=composer --no-log-prefix composer 2>&1
+docker compose --progress quiet -f "$DIR/compose/composer.yml" --project-directory "$DIR/.." --project-name=squirrel_queries_composer run --rm composer composer --ansi "$@" 2>&1
